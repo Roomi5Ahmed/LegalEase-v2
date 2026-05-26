@@ -1,0 +1,387 @@
+{
+  "communities": {
+    "0": [
+      "backend_app_api_v1_routes_py",
+      "backend_app_models_domain_py",
+      "backend_app_services_audit_engine_py",
+      "backend_app_services_audit_processor_py",
+      "backend_app_services_cost_extractor_py",
+      "backend_app_services_fairness_scorer_py",
+      "backend_app_services_jurisdiction_validator_py",
+      "base",
+      "lib_api_uploaddocument",
+      "models_domain_auditlog",
+      "models_domain_clauseflag",
+      "models_domain_costitem",
+      "models_domain_documentsession",
+      "models_domain_flagfeedback",
+      "models_domain_ratelimit",
+      "services_audit_engine_run_audit",
+      "services_audit_processor_process_audit",
+      "services_cost_extractor_extract_costs",
+      "services_fairness_scorer_calculate_fairness_score",
+      "services_jurisdiction_validator_check_jurisdiction_void",
+      "v1_routes_check_rate_limit",
+      "v1_routes_list_document_types",
+      "v1_routes_list_jurisdictions",
+      "v1_routes_require_session_token",
+      "v1_routes_submit_flag_feedback"
+    ],
+    "1": [
+      "frontend_package_dependencies",
+      "frontend_package_dependencies_diff",
+      "frontend_package_dependencies_next",
+      "frontend_package_dependencies_react",
+      "frontend_package_dependencies_react_dom",
+      "frontend_package_devdependencies",
+      "frontend_package_devdependencies_autoprefixer",
+      "frontend_package_devdependencies_postcss",
+      "frontend_package_devdependencies_tailwindcss",
+      "frontend_package_devdependencies_types_diff",
+      "frontend_package_devdependencies_types_node",
+      "frontend_package_devdependencies_types_react",
+      "frontend_package_devdependencies_typescript",
+      "frontend_package_json",
+      "frontend_package_name",
+      "frontend_package_private",
+      "frontend_package_scripts",
+      "frontend_package_scripts_build",
+      "frontend_package_scripts_dev",
+      "frontend_package_scripts_lint",
+      "frontend_package_scripts_start",
+      "frontend_package_version"
+    ],
+    "2": [
+      "app_errors_apperror",
+      "app_errors_apperror_init",
+      "app_errors_error_response",
+      "app_errors_errorcode",
+      "backend_app_api_v1_init_py",
+      "backend_app_errors_py",
+      "backend_app_services_counter_clause_py",
+      "backend_app_services_export_service_py",
+      "backend_app_services_ingestion_py",
+      "enum",
+      "exception",
+      "lib_api_exportredline",
+      "services_export_service_generate_redline_pdf",
+      "services_ingestion_extract_text",
+      "services_ingestion_extract_text_from_pdf",
+      "services_ingestion_extract_text_from_pdf_plumber",
+      "services_ingestion_extract_text_from_txt",
+      "str",
+      "v1_init_chat_websocket",
+      "v1_routes_generate_counter_clause"
+    ],
+    "3": [
+      "frontend_tsconfig_compileroptions",
+      "frontend_tsconfig_compileroptions_allowjs",
+      "frontend_tsconfig_compileroptions_esmoduleinterop",
+      "frontend_tsconfig_compileroptions_incremental",
+      "frontend_tsconfig_compileroptions_isolatedmodules",
+      "frontend_tsconfig_compileroptions_jsx",
+      "frontend_tsconfig_compileroptions_lib",
+      "frontend_tsconfig_compileroptions_module",
+      "frontend_tsconfig_compileroptions_moduleresolution",
+      "frontend_tsconfig_compileroptions_noemit",
+      "frontend_tsconfig_compileroptions_paths",
+      "frontend_tsconfig_compileroptions_plugins",
+      "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "frontend_tsconfig_compileroptions_skiplibcheck",
+      "frontend_tsconfig_compileroptions_strict",
+      "frontend_tsconfig_compileroptions_target",
+      "frontend_tsconfig_exclude",
+      "frontend_tsconfig_include",
+      "frontend_tsconfig_json",
+      "frontend_tsconfig_paths"
+    ],
+    "4": [
+      "app_page_home",
+      "chat_page_chatpage",
+      "frontend_app_audit_sessionid_chat_page_tsx",
+      "frontend_app_audit_sessionid_processing_page_tsx",
+      "frontend_app_page_tsx",
+      "frontend_components_chatinterface_tsx",
+      "frontend_components_documenttypeselector_tsx",
+      "frontend_components_jurisdictionselector_tsx",
+      "frontend_lib_api_ts",
+      "lib_api_apifetch",
+      "lib_api_connectchat",
+      "lib_api_getauditstatus",
+      "lib_api_getdocumenttypes",
+      "lib_api_getjurisdictions",
+      "lib_api_getsessiontoken",
+      "lib_api_streamcounterclause",
+      "processing_page_processingpage",
+      "processing_page_stages"
+    ],
+    "5": [
+      "backend_app_models_schemas_py",
+      "basemodel",
+      "lib_api_getauditresults",
+      "models_schemas_auditresultschema",
+      "models_schemas_auditstatusresponse",
+      "models_schemas_chatmessage",
+      "models_schemas_chatrequest",
+      "models_schemas_clauseflagschema",
+      "models_schemas_costitemschema",
+      "models_schemas_counterclauserequest",
+      "models_schemas_counterclauseresponse",
+      "models_schemas_documenttypeoption",
+      "models_schemas_errordetail",
+      "models_schemas_flagfeedbackrequest",
+      "models_schemas_jurisdictionoption",
+      "models_schemas_uploadresponse"
+    ],
+    "6": [
+      "components_clauseflagcard_severity_colors",
+      "components_fairnessscorebadge_grade_colors",
+      "components_fairnessscorebadge_grade_labels",
+      "frontend_app_audit_sessionid_page_tsx",
+      "frontend_app_audit_sessionid_redline_page_tsx",
+      "frontend_components_clauseflagcard_tsx",
+      "frontend_components_costimpactcard_tsx",
+      "frontend_components_fairnessscorebadge_tsx",
+      "frontend_components_redlinediffview_tsx",
+      "redline_page_redlinepage",
+      "sessionid_page_auditpage"
+    ],
+    "7": [
+      "legalease_v2_skills_lock_skills",
+      "legalease_v2_skills_lock_skills_frontend_design",
+      "legalease_v2_skills_lock_skills_next_best_practices",
+      "legalease_v2_skills_lock_skills_ui_ux_pro_max",
+      "legalease_v2_skills_lock_ui_ux_pro_max_computedhash",
+      "legalease_v2_skills_lock_ui_ux_pro_max_skillpath",
+      "legalease_v2_skills_lock_ui_ux_pro_max_source",
+      "legalease_v2_skills_lock_ui_ux_pro_max_sourcetype",
+      "legalease_v2_skills_lock_version",
+      "skills_lock_json"
+    ],
+    "8": [
+      "services_rag_service_chroma_client",
+      "services_rag_service_embedding_model",
+      "services_rag_service_ragservice",
+      "services_rag_service_ragservice_delete_session",
+      "services_rag_service_ragservice_embed_fn",
+      "services_rag_service_ragservice_index_document",
+      "services_rag_service_ragservice_init",
+      "services_rag_service_ragservice_query",
+      "services_rag_service_splitter"
+    ],
+    "9": [
+      "backend_app_services_llm_client_py",
+      "services_llm_client_client",
+      "services_llm_client_llmclient",
+      "services_llm_client_llmclient_generate",
+      "services_llm_client_llmclient_generate_stream",
+      "services_llm_client_llmclient_init"
+    ],
+    "10": [
+      "app_layout_metadata",
+      "app_layout_rootlayout",
+      "frontend_app_layout_tsx"
+    ],
+    "11": [
+      "app_config_settings",
+      "backend_app_config_py",
+      "basesettings"
+    ],
+    "12": [
+      "app_database_get_db",
+      "backend_app_database_py"
+    ],
+    "13": [
+      "app_main_lifespan",
+      "backend_app_main_py"
+    ],
+    "14": [
+      "failed_page_failedpage",
+      "frontend_app_audit_sessionid_failed_page_tsx"
+    ],
+    "15": [
+      "opencode_opencode_json",
+      "opencode_opencode_plugin"
+    ],
+    "16": [
+      "opencode_plugins_graphify_js",
+      "plugins_graphify_graphifyplugin"
+    ],
+    "17": [
+      "backend_app_init_py"
+    ],
+    "18": [
+      "backend_app_api_init_py"
+    ],
+    "19": [
+      "backend_app_data_jurisdictions_py"
+    ],
+    "20": [
+      "backend_app_data_init_py"
+    ],
+    "21": [
+      "backend_app_models_init_py"
+    ],
+    "22": [
+      "backend_app_services_init_py"
+    ],
+    "23": [
+      "backend_app_utils_init_py"
+    ],
+    "24": [
+      "frontend_next_env_d_ts"
+    ],
+    "25": [
+      "frontend_next_config_js"
+    ],
+    "26": [
+      "frontend_postcss_config_js"
+    ],
+    "27": [
+      "frontend_tailwind_config_js"
+    ]
+  },
+  "cohesion": {
+    "0": 0.11333333333333333,
+    "1": 0.09090909090909091,
+    "2": 0.1631578947368421,
+    "3": 0.1,
+    "4": 0.17647058823529413,
+    "5": 0.24166666666666667,
+    "6": 0.2,
+    "7": 0.37777777777777777,
+    "8": 0.2777777777777778,
+    "9": 0.3333333333333333,
+    "10": 0.6666666666666666,
+    "11": 0.6666666666666666,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0
+  },
+  "gods": [
+    {
+      "id": "frontend_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 16
+    },
+    {
+      "id": "app_errors_apperror",
+      "label": "AppError",
+      "degree": 13
+    },
+    {
+      "id": "lib_api_getauditresults",
+      "label": "getAuditResults()",
+      "degree": 12
+    },
+    {
+      "id": "services_audit_processor_process_audit",
+      "label": "process_audit()",
+      "degree": 10
+    },
+    {
+      "id": "lib_api_uploaddocument",
+      "label": "uploadDocument()",
+      "degree": 10
+    },
+    {
+      "id": "services_rag_service_ragservice",
+      "label": "RAGService",
+      "degree": 8
+    },
+    {
+      "id": "lib_api_apifetch",
+      "label": "apiFetch()",
+      "degree": 8
+    },
+    {
+      "id": "lib_api_getauditstatus",
+      "label": "getAuditStatus()",
+      "degree": 7
+    },
+    {
+      "id": "lib_api_exportredline",
+      "label": "exportRedline()",
+      "degree": 7
+    },
+    {
+      "id": "app_errors_error_response",
+      "label": "error_response()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "process_audit()",
+      "target": "next",
+      "source_files": [
+        "backend/app/services/audit_processor.py",
+        "frontend/package.json"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "_check_rate_limit()",
+      "target": "AppError",
+      "source_files": [
+        "backend/app/api/v1/routes.py",
+        "backend/app/errors.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "process_audit()",
+      "target": "run_audit()",
+      "source_files": [
+        "backend/app/services/audit_processor.py",
+        "backend/app/services/audit_engine.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `run_audit()` unexpectedly reaches hub `process_audit()`"
+    },
+    {
+      "source": "process_audit()",
+      "target": "check_jurisdiction_void()",
+      "source_files": [
+        "backend/app/services/audit_processor.py",
+        "backend/app/services/jurisdiction_validator.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `check_jurisdiction_void()` unexpectedly reaches hub `process_audit()`"
+    },
+    {
+      "source": "process_audit()",
+      "target": "calculate_fairness_score()",
+      "source_files": [
+        "backend/app/services/audit_processor.py",
+        "backend/app/services/fairness_scorer.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `calculate_fairness_score()` unexpectedly reaches hub `process_audit()`"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

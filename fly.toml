@@ -1,0 +1,32 @@
+app = "legalease-backend"
+primary_region = "ord"
+
+[build]
+  docker = "backend/Dockerfile"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["app"]
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256
+
+[mounts]
+  source = "legalease_data"
+  destination = "/data"
+
+[env]
+  DATABASE_URL = "postgresql+asyncpg://user:pass@ep-xxx.us-east-2.aws.neon.tech/neondb?sslmode=require"
+  CHROMA_MODE = "embedded"
+  CHROMA_PATH = "/data/chroma"
+  HF_HOME = "/data/huggingface"
+  SENTENCE_TRANSFORMERS_HOME = "/data/sentence-transformers"
+  MISTRAL_API_KEY = "your-mistral-key-here"
+  CORS_ORIGINS = "https://legalease-frontend.vercel.app"
+  ENVIRONMENT = "production"

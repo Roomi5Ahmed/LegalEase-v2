@@ -1,0 +1,247 @@
+{
+  "C:\\Git\\LegalEase-v2\\skills-lock.json": {
+    "mtime": 1779207042.9556317,
+    "ast_hash": "b911b75c0cdcb81937441270aab1dd1b",
+    "semantic_hash": "b911b75c0cdcb81937441270aab1dd1b"
+  },
+  "C:\\Git\\LegalEase-v2\\.opencode\\opencode.json": {
+    "mtime": 1779250801.773579,
+    "ast_hash": "f2ae21510d07365eb2bce8159272c7a0",
+    "semantic_hash": "f2ae21510d07365eb2bce8159272c7a0"
+  },
+  "C:\\Git\\LegalEase-v2\\.opencode\\plugins\\graphify.js": {
+    "mtime": 1779250801.773579,
+    "ast_hash": "32b67963417a30cb80544e0b2a56a98d",
+    "semantic_hash": "32b67963417a30cb80544e0b2a56a98d"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\config.py": {
+    "mtime": 1779207733.363208,
+    "ast_hash": "a63499d069420f3adf187cc66db399c1",
+    "semantic_hash": "a63499d069420f3adf187cc66db399c1"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\database.py": {
+    "mtime": 1779207748.907806,
+    "ast_hash": "85363e74a11c057fe956c4022b82afbe",
+    "semantic_hash": "85363e74a11c057fe956c4022b82afbe"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\errors.py": {
+    "mtime": 1779207744.0415063,
+    "ast_hash": "9c25bf1c8f6b33472095014bdf3998ad",
+    "semantic_hash": "9c25bf1c8f6b33472095014bdf3998ad"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\main.py": {
+    "mtime": 1779207845.8789928,
+    "ast_hash": "6df9eb51d7d5b8e483d33f77479b870e",
+    "semantic_hash": "6df9eb51d7d5b8e483d33f77479b870e"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\__init__.py": {
+    "mtime": 1779207808.5853846,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\api\\__init__.py": {
+    "mtime": 1779207812.410897,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\api\\v1\\routes.py": {
+    "mtime": 1779208153.9075005,
+    "ast_hash": "b92e40fc948474bb81202d27ba1e45f8",
+    "semantic_hash": "b92e40fc948474bb81202d27ba1e45f8"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\api\\v1\\__init__.py": {
+    "mtime": 1779208075.0546708,
+    "ast_hash": "e9f0edd5bc5271af184e90c709358602",
+    "semantic_hash": "e9f0edd5bc5271af184e90c709358602"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\data\\jurisdictions.py": {
+    "mtime": 1779207804.5069582,
+    "ast_hash": "1d1da800c476726ed005ff81858b59c9",
+    "semantic_hash": "1d1da800c476726ed005ff81858b59c9"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\data\\__init__.py": {
+    "mtime": 1779207836.9749787,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\models\\domain.py": {
+    "mtime": 1779250218.4322345,
+    "ast_hash": "6dc9c4fb0ac5c91093abfa02242d2b40",
+    "semantic_hash": "6dc9c4fb0ac5c91093abfa02242d2b40"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\models\\schemas.py": {
+    "mtime": 1779207785.1078532,
+    "ast_hash": "1be87c127d59dcdcfb73e66745c60401",
+    "semantic_hash": "1be87c127d59dcdcfb73e66745c60401"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\models\\__init__.py": {
+    "mtime": 1779207828.72999,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\audit_engine.py": {
+    "mtime": 1779207896.3558216,
+    "ast_hash": "16cf2561948ec31504b89c6925e5d9fb",
+    "semantic_hash": "16cf2561948ec31504b89c6925e5d9fb"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\audit_processor.py": {
+    "mtime": 1779208096.2549458,
+    "ast_hash": "5c0dde92e32ea09fe59cca38be112225",
+    "semantic_hash": "5c0dde92e32ea09fe59cca38be112225"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\cost_extractor.py": {
+    "mtime": 1779207921.749166,
+    "ast_hash": "d14c8eeace882beda4124e8ec697be79",
+    "semantic_hash": "d14c8eeace882beda4124e8ec697be79"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\counter_clause.py": {
+    "mtime": 1779207948.1291473,
+    "ast_hash": "c385e2e7fe0ce60534294604c6446e85",
+    "semantic_hash": "c385e2e7fe0ce60534294604c6446e85"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\export_service.py": {
+    "mtime": 1779207994.6669564,
+    "ast_hash": "c18bc92ad7c521f62be1c3165c7892e7",
+    "semantic_hash": "c18bc92ad7c521f62be1c3165c7892e7"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\fairness_scorer.py": {
+    "mtime": 1779207906.7777739,
+    "ast_hash": "8cf5728cea1c8c1ad5261ae86871dcb8",
+    "semantic_hash": "8cf5728cea1c8c1ad5261ae86871dcb8"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\ingestion.py": {
+    "mtime": 1779207867.8992944,
+    "ast_hash": "d0c3bed30bf20523437f0cd4bab49e2e",
+    "semantic_hash": "d0c3bed30bf20523437f0cd4bab49e2e"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\jurisdiction_validator.py": {
+    "mtime": 1779207937.9348555,
+    "ast_hash": "828a957a4996775bbaea822007d6ab9e",
+    "semantic_hash": "828a957a4996775bbaea822007d6ab9e"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\llm_client.py": {
+    "mtime": 1779250027.557453,
+    "ast_hash": "a0e36643201f60872ba9782aeeae8819",
+    "semantic_hash": "a0e36643201f60872ba9782aeeae8819"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\rag_service.py": {
+    "mtime": 1779249731.11263,
+    "ast_hash": "f5d6e626090eb6e8419945d9cc25ca3f",
+    "semantic_hash": "f5d6e626090eb6e8419945d9cc25ca3f"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\services\\__init__.py": {
+    "mtime": 1779207823.5124383,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "C:\\Git\\LegalEase-v2\\backend\\app\\utils\\__init__.py": {
+    "mtime": 1779207832.438058,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\next-env.d.ts": {
+    "mtime": 1779247569.8209014,
+    "ast_hash": "90426577ad8f38459f3e566411c85589",
+    "semantic_hash": "90426577ad8f38459f3e566411c85589"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\next.config.js": {
+    "mtime": 1779208169.0849593,
+    "ast_hash": "3501a5a418be305d307ec02475d6c8d1",
+    "semantic_hash": "3501a5a418be305d307ec02475d6c8d1"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\package.json": {
+    "mtime": 1779208163.1086814,
+    "ast_hash": "3dc362a934671a04ad8adf24173cc3cc",
+    "semantic_hash": "3dc362a934671a04ad8adf24173cc3cc"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\postcss.config.js": {
+    "mtime": 1779208184.3122132,
+    "ast_hash": "8640f9b2e6475cc3f5b1ff4548925765",
+    "semantic_hash": "8640f9b2e6475cc3f5b1ff4548925765"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\tailwind.config.js": {
+    "mtime": 1779208178.9698982,
+    "ast_hash": "adbd4abfada99550601b05c6d1137ed8",
+    "semantic_hash": "adbd4abfada99550601b05c6d1137ed8"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\tsconfig.json": {
+    "mtime": 1779208192.2281294,
+    "ast_hash": "30bfab247b1544c2973de774efa2bc19",
+    "semantic_hash": "30bfab247b1544c2973de774efa2bc19"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\app\\layout.tsx": {
+    "mtime": 1779208210.7537813,
+    "ast_hash": "32d85660fa3142408efd493b2357308c",
+    "semantic_hash": "32d85660fa3142408efd493b2357308c"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\app\\page.tsx": {
+    "mtime": 1779208267.8761306,
+    "ast_hash": "3255ebc4b037533739d6b9a06b269292",
+    "semantic_hash": "3255ebc4b037533739d6b9a06b269292"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\app\\audit\\[sessionId]\\page.tsx": {
+    "mtime": 1779208398.5530534,
+    "ast_hash": "69b8c1292b67a809e6788e3957d3a7d3",
+    "semantic_hash": "69b8c1292b67a809e6788e3957d3a7d3"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\app\\audit\\[sessionId]\\chat\\page.tsx": {
+    "mtime": 1779208500.4313037,
+    "ast_hash": "9cd7a17748de5ae8d69d1a3bcfa4bff2",
+    "semantic_hash": "9cd7a17748de5ae8d69d1a3bcfa4bff2"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\app\\audit\\[sessionId]\\failed\\page.tsx": {
+    "mtime": 1779208326.8552656,
+    "ast_hash": "341fd97b7a3324f37264b68f9cf3ee73",
+    "semantic_hash": "341fd97b7a3324f37264b68f9cf3ee73"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\app\\audit\\[sessionId]\\processing\\page.tsx": {
+    "mtime": 1779208309.5535638,
+    "ast_hash": "efc7d42468f4c082ea31553165978332",
+    "semantic_hash": "efc7d42468f4c082ea31553165978332"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\app\\audit\\[sessionId]\\redline\\page.tsx": {
+    "mtime": 1779208452.0869865,
+    "ast_hash": "bed4ad755e7f270612342d19009bb56b",
+    "semantic_hash": "bed4ad755e7f270612342d19009bb56b"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\components\\ChatInterface.tsx": {
+    "mtime": 1779208483.5404518,
+    "ast_hash": "104a52db0b3aafe89dd6b191cc57c4c1",
+    "semantic_hash": "104a52db0b3aafe89dd6b191cc57c4c1"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\components\\ClauseFlagCard.tsx": {
+    "mtime": 1779208374.59248,
+    "ast_hash": "f6daaf86b07c44364bb853d8a765f355",
+    "semantic_hash": "f6daaf86b07c44364bb853d8a765f355"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\components\\CostImpactCard.tsx": {
+    "mtime": 1779208352.627828,
+    "ast_hash": "009a0cabc7b28f4eca8e5aa6a2345f65",
+    "semantic_hash": "009a0cabc7b28f4eca8e5aa6a2345f65"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\components\\DocumentTypeSelector.tsx": {
+    "mtime": 1779208289.7792616,
+    "ast_hash": "646ca9de7531689787aef09bc8af1d6f",
+    "semantic_hash": "646ca9de7531689787aef09bc8af1d6f"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\components\\FairnessScoreBadge.tsx": {
+    "mtime": 1779208339.3524969,
+    "ast_hash": "23b370fd1f3b327e7036f60457f3457e",
+    "semantic_hash": "23b370fd1f3b327e7036f60457f3457e"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\components\\JurisdictionSelector.tsx": {
+    "mtime": 1779208277.089295,
+    "ast_hash": "6e4a770507dff04b8ca7fbc3ce3d015a",
+    "semantic_hash": "6e4a770507dff04b8ca7fbc3ce3d015a"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\components\\RedlineDiffView.tsx": {
+    "mtime": 1779208419.8409586,
+    "ast_hash": "c3a3270c56cf718ad4e516d4b28f06af",
+    "semantic_hash": "c3a3270c56cf718ad4e516d4b28f06af"
+  },
+  "C:\\Git\\LegalEase-v2\\frontend\\lib\\api.ts": {
+    "mtime": 1779208239.5155208,
+    "ast_hash": "bdaa5436993c5a5f172c6e6f3b816ccb",
+    "semantic_hash": "bdaa5436993c5a5f172c6e6f3b816ccb"
+  }
+}

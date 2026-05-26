@@ -1,0 +1,4185 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "skills-lock.json",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L1",
+      "id": "skills_lock_json",
+      "community": 7,
+      "norm_label": "skills-lock.json"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L2",
+      "id": "legalease_v2_skills_lock_version",
+      "community": 7,
+      "norm_label": "version"
+    },
+    {
+      "label": "skills",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L3",
+      "id": "legalease_v2_skills_lock_skills",
+      "community": 7,
+      "norm_label": "skills"
+    },
+    {
+      "label": "frontend-design",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L4",
+      "id": "legalease_v2_skills_lock_skills_frontend_design",
+      "community": 7,
+      "norm_label": "frontend-design"
+    },
+    {
+      "label": "next-best-practices",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L10",
+      "id": "legalease_v2_skills_lock_skills_next_best_practices",
+      "community": 7,
+      "norm_label": "next-best-practices"
+    },
+    {
+      "label": "ui-ux-pro-max",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L16",
+      "id": "legalease_v2_skills_lock_skills_ui_ux_pro_max",
+      "community": 7,
+      "norm_label": "ui-ux-pro-max"
+    },
+    {
+      "label": "source",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L17",
+      "id": "legalease_v2_skills_lock_ui_ux_pro_max_source",
+      "community": 7,
+      "norm_label": "source"
+    },
+    {
+      "label": "sourceType",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L18",
+      "id": "legalease_v2_skills_lock_ui_ux_pro_max_sourcetype",
+      "community": 7,
+      "norm_label": "sourcetype"
+    },
+    {
+      "label": "skillPath",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L19",
+      "id": "legalease_v2_skills_lock_ui_ux_pro_max_skillpath",
+      "community": 7,
+      "norm_label": "skillpath"
+    },
+    {
+      "label": "computedHash",
+      "file_type": "code",
+      "source_file": "skills-lock.json",
+      "source_location": "L20",
+      "id": "legalease_v2_skills_lock_ui_ux_pro_max_computedhash",
+      "community": 7,
+      "norm_label": "computedhash"
+    },
+    {
+      "label": "opencode.json",
+      "file_type": "code",
+      "source_file": ".opencode/opencode.json",
+      "source_location": "L1",
+      "id": "opencode_opencode_json",
+      "community": 15,
+      "norm_label": "opencode.json"
+    },
+    {
+      "label": "plugin",
+      "file_type": "code",
+      "source_file": ".opencode/opencode.json",
+      "source_location": "L2",
+      "id": "opencode_opencode_plugin",
+      "community": 15,
+      "norm_label": "plugin"
+    },
+    {
+      "label": "graphify.js",
+      "file_type": "code",
+      "source_file": ".opencode/plugins/graphify.js",
+      "source_location": "L1",
+      "id": "opencode_plugins_graphify_js",
+      "community": 16,
+      "norm_label": "graphify.js"
+    },
+    {
+      "label": "GraphifyPlugin()",
+      "file_type": "code",
+      "source_file": ".opencode/plugins/graphify.js",
+      "source_location": "L6",
+      "id": "plugins_graphify_graphifyplugin",
+      "community": 16,
+      "norm_label": "graphifyplugin()"
+    },
+    {
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "backend/app/config.py",
+      "source_location": "L1",
+      "id": "backend_app_config_py",
+      "community": 11,
+      "norm_label": "config.py"
+    },
+    {
+      "label": "Settings",
+      "file_type": "code",
+      "source_file": "backend/app/config.py",
+      "source_location": "L4",
+      "id": "app_config_settings",
+      "community": 11,
+      "norm_label": "settings"
+    },
+    {
+      "label": "BaseSettings",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "basesettings",
+      "community": 11,
+      "norm_label": "basesettings"
+    },
+    {
+      "label": "database.py",
+      "file_type": "code",
+      "source_file": "backend/app/database.py",
+      "source_location": "L1",
+      "id": "backend_app_database_py",
+      "community": 12,
+      "norm_label": "database.py"
+    },
+    {
+      "label": "get_db()",
+      "file_type": "code",
+      "source_file": "backend/app/database.py",
+      "source_location": "L9",
+      "id": "app_database_get_db",
+      "community": 12,
+      "norm_label": "get_db()"
+    },
+    {
+      "label": "errors.py",
+      "file_type": "code",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L1",
+      "id": "backend_app_errors_py",
+      "community": 2,
+      "norm_label": "errors.py"
+    },
+    {
+      "label": "ErrorCode",
+      "file_type": "code",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L6",
+      "id": "app_errors_errorcode",
+      "community": 2,
+      "norm_label": "errorcode"
+    },
+    {
+      "label": "str",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "str",
+      "community": 2,
+      "norm_label": "str"
+    },
+    {
+      "label": "Enum",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "enum",
+      "community": 2,
+      "norm_label": "enum"
+    },
+    {
+      "label": "AppError",
+      "file_type": "code",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L24",
+      "id": "app_errors_apperror",
+      "community": 2,
+      "norm_label": "apperror"
+    },
+    {
+      "label": "Exception",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "exception",
+      "community": 2,
+      "norm_label": "exception"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L25",
+      "id": "app_errors_apperror_init",
+      "community": 2,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": "error_response()",
+      "file_type": "code",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L39",
+      "id": "app_errors_error_response",
+      "community": 2,
+      "norm_label": "error_response()"
+    },
+    {
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "backend/app/main.py",
+      "source_location": "L1",
+      "id": "backend_app_main_py",
+      "community": 13,
+      "norm_label": "main.py"
+    },
+    {
+      "label": "lifespan()",
+      "file_type": "code",
+      "source_file": "backend/app/main.py",
+      "source_location": "L13",
+      "id": "app_main_lifespan",
+      "community": 13,
+      "norm_label": "lifespan()"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend/app/__init__.py",
+      "source_location": "L1",
+      "id": "backend_app_init_py",
+      "community": 17,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend/app/api/__init__.py",
+      "source_location": "L1",
+      "id": "backend_app_api_init_py",
+      "community": 18,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "routes.py",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L1",
+      "id": "backend_app_api_v1_routes_py",
+      "community": 0,
+      "norm_label": "routes.py"
+    },
+    {
+      "label": "_require_session_token()",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L38",
+      "id": "v1_routes_require_session_token",
+      "community": 0,
+      "norm_label": "_require_session_token()"
+    },
+    {
+      "label": "_check_rate_limit()",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L44",
+      "id": "v1_routes_check_rate_limit",
+      "community": 0,
+      "norm_label": "_check_rate_limit()"
+    },
+    {
+      "label": "generate_counter_clause()",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L271",
+      "id": "v1_routes_generate_counter_clause",
+      "community": 2,
+      "norm_label": "generate_counter_clause()"
+    },
+    {
+      "label": "list_jurisdictions()",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L393",
+      "id": "v1_routes_list_jurisdictions",
+      "community": 0,
+      "norm_label": "list_jurisdictions()"
+    },
+    {
+      "label": "list_document_types()",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L401",
+      "id": "v1_routes_list_document_types",
+      "community": 0,
+      "norm_label": "list_document_types()"
+    },
+    {
+      "label": "submit_flag_feedback()",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L409",
+      "id": "v1_routes_submit_flag_feedback",
+      "community": 0,
+      "norm_label": "submit_flag_feedback()"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/__init__.py",
+      "source_location": "L1",
+      "id": "backend_app_api_v1_init_py",
+      "community": 2,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "chat_websocket()",
+      "file_type": "code",
+      "source_file": "backend/app/api/v1/__init__.py",
+      "source_location": "L27",
+      "id": "v1_init_chat_websocket",
+      "community": 2,
+      "norm_label": "chat_websocket()"
+    },
+    {
+      "label": "jurisdictions.py",
+      "file_type": "code",
+      "source_file": "backend/app/data/jurisdictions.py",
+      "source_location": "L1",
+      "id": "backend_app_data_jurisdictions_py",
+      "community": 19,
+      "norm_label": "jurisdictions.py"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend/app/data/__init__.py",
+      "source_location": "L1",
+      "id": "backend_app_data_init_py",
+      "community": 20,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "domain.py",
+      "file_type": "code",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L1",
+      "id": "backend_app_models_domain_py",
+      "community": 0,
+      "norm_label": "domain.py"
+    },
+    {
+      "label": "DocumentSession",
+      "file_type": "code",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L23",
+      "id": "models_domain_documentsession",
+      "community": 0,
+      "norm_label": "documentsession"
+    },
+    {
+      "label": "Base",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "base",
+      "community": 0,
+      "norm_label": "base"
+    },
+    {
+      "label": "ClauseFlag",
+      "file_type": "code",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L40",
+      "id": "models_domain_clauseflag",
+      "community": 0,
+      "norm_label": "clauseflag"
+    },
+    {
+      "label": "CostItem",
+      "file_type": "code",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L59",
+      "id": "models_domain_costitem",
+      "community": 0,
+      "norm_label": "costitem"
+    },
+    {
+      "label": "FlagFeedback",
+      "file_type": "code",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L75",
+      "id": "models_domain_flagfeedback",
+      "community": 0,
+      "norm_label": "flagfeedback"
+    },
+    {
+      "label": "AuditLog",
+      "file_type": "code",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L89",
+      "id": "models_domain_auditlog",
+      "community": 0,
+      "norm_label": "auditlog"
+    },
+    {
+      "label": "RateLimit",
+      "file_type": "code",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L101",
+      "id": "models_domain_ratelimit",
+      "community": 0,
+      "norm_label": "ratelimit"
+    },
+    {
+      "label": "schemas.py",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L1",
+      "id": "backend_app_models_schemas_py",
+      "community": 5,
+      "norm_label": "schemas.py"
+    },
+    {
+      "label": "DocumentTypeOption",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L9",
+      "id": "models_schemas_documenttypeoption",
+      "community": 5,
+      "norm_label": "documenttypeoption"
+    },
+    {
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "basemodel",
+      "community": 5,
+      "norm_label": "basemodel"
+    },
+    {
+      "label": "JurisdictionOption",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L17",
+      "id": "models_schemas_jurisdictionoption",
+      "community": 5,
+      "norm_label": "jurisdictionoption"
+    },
+    {
+      "label": "UploadResponse",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L25",
+      "id": "models_schemas_uploadresponse",
+      "community": 5,
+      "norm_label": "uploadresponse"
+    },
+    {
+      "label": "AuditStatusResponse",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L31",
+      "id": "models_schemas_auditstatusresponse",
+      "community": 5,
+      "norm_label": "auditstatusresponse"
+    },
+    {
+      "label": "ClauseFlagSchema",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L38",
+      "id": "models_schemas_clauseflagschema",
+      "community": 5,
+      "norm_label": "clauseflagschema"
+    },
+    {
+      "label": "CostItemSchema",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L51",
+      "id": "models_schemas_costitemschema",
+      "community": 5,
+      "norm_label": "costitemschema"
+    },
+    {
+      "label": "AuditResultSchema",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L62",
+      "id": "models_schemas_auditresultschema",
+      "community": 5,
+      "norm_label": "auditresultschema"
+    },
+    {
+      "label": "CounterClauseRequest",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L75",
+      "id": "models_schemas_counterclauserequest",
+      "community": 5,
+      "norm_label": "counterclauserequest"
+    },
+    {
+      "label": "CounterClauseResponse",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L83",
+      "id": "models_schemas_counterclauseresponse",
+      "community": 5,
+      "norm_label": "counterclauseresponse"
+    },
+    {
+      "label": "ChatMessage",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L89",
+      "id": "models_schemas_chatmessage",
+      "community": 5,
+      "norm_label": "chatmessage"
+    },
+    {
+      "label": "ChatRequest",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L95",
+      "id": "models_schemas_chatrequest",
+      "community": 5,
+      "norm_label": "chatrequest"
+    },
+    {
+      "label": "FlagFeedbackRequest",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L100",
+      "id": "models_schemas_flagfeedbackrequest",
+      "community": 5,
+      "norm_label": "flagfeedbackrequest"
+    },
+    {
+      "label": "ErrorDetail",
+      "file_type": "code",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L107",
+      "id": "models_schemas_errordetail",
+      "community": 5,
+      "norm_label": "errordetail"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend/app/models/__init__.py",
+      "source_location": "L1",
+      "id": "backend_app_models_init_py",
+      "community": 21,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "audit_engine.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/audit_engine.py",
+      "source_location": "L1",
+      "id": "backend_app_services_audit_engine_py",
+      "community": 0,
+      "norm_label": "audit_engine.py"
+    },
+    {
+      "label": "run_audit()",
+      "file_type": "code",
+      "source_file": "backend/app/services/audit_engine.py",
+      "source_location": "L35",
+      "id": "services_audit_engine_run_audit",
+      "community": 0,
+      "norm_label": "run_audit()"
+    },
+    {
+      "label": "audit_processor.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L1",
+      "id": "backend_app_services_audit_processor_py",
+      "community": 0,
+      "norm_label": "audit_processor.py"
+    },
+    {
+      "label": "process_audit()",
+      "file_type": "code",
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L16",
+      "id": "services_audit_processor_process_audit",
+      "community": 0,
+      "norm_label": "process_audit()"
+    },
+    {
+      "label": "cost_extractor.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/cost_extractor.py",
+      "source_location": "L1",
+      "id": "backend_app_services_cost_extractor_py",
+      "community": 0,
+      "norm_label": "cost_extractor.py"
+    },
+    {
+      "label": "extract_costs()",
+      "file_type": "code",
+      "source_file": "backend/app/services/cost_extractor.py",
+      "source_location": "L32",
+      "id": "services_cost_extractor_extract_costs",
+      "community": 0,
+      "norm_label": "extract_costs()"
+    },
+    {
+      "label": "counter_clause.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/counter_clause.py",
+      "source_location": "L1",
+      "id": "backend_app_services_counter_clause_py",
+      "community": 2,
+      "norm_label": "counter_clause.py"
+    },
+    {
+      "label": "export_service.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/export_service.py",
+      "source_location": "L1",
+      "id": "backend_app_services_export_service_py",
+      "community": 2,
+      "norm_label": "export_service.py"
+    },
+    {
+      "label": "generate_redline_pdf()",
+      "file_type": "code",
+      "source_file": "backend/app/services/export_service.py",
+      "source_location": "L19",
+      "id": "services_export_service_generate_redline_pdf",
+      "community": 2,
+      "norm_label": "generate_redline_pdf()"
+    },
+    {
+      "label": "fairness_scorer.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/fairness_scorer.py",
+      "source_location": "L1",
+      "id": "backend_app_services_fairness_scorer_py",
+      "community": 0,
+      "norm_label": "fairness_scorer.py"
+    },
+    {
+      "label": "calculate_fairness_score()",
+      "file_type": "code",
+      "source_file": "backend/app/services/fairness_scorer.py",
+      "source_location": "L17",
+      "id": "services_fairness_scorer_calculate_fairness_score",
+      "community": 0,
+      "norm_label": "calculate_fairness_score()"
+    },
+    {
+      "label": "ingestion.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L1",
+      "id": "backend_app_services_ingestion_py",
+      "community": 2,
+      "norm_label": "ingestion.py"
+    },
+    {
+      "label": "extract_text_from_pdf()",
+      "file_type": "code",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L15",
+      "id": "services_ingestion_extract_text_from_pdf",
+      "community": 2,
+      "norm_label": "extract_text_from_pdf()"
+    },
+    {
+      "label": "extract_text_from_pdf_plumber()",
+      "file_type": "code",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L41",
+      "id": "services_ingestion_extract_text_from_pdf_plumber",
+      "community": 2,
+      "norm_label": "extract_text_from_pdf_plumber()"
+    },
+    {
+      "label": "extract_text_from_txt()",
+      "file_type": "code",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L90",
+      "id": "services_ingestion_extract_text_from_txt",
+      "community": 2,
+      "norm_label": "extract_text_from_txt()"
+    },
+    {
+      "label": "extract_text()",
+      "file_type": "code",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L104",
+      "id": "services_ingestion_extract_text",
+      "community": 2,
+      "norm_label": "extract_text()"
+    },
+    {
+      "label": "jurisdiction_validator.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/jurisdiction_validator.py",
+      "source_location": "L1",
+      "id": "backend_app_services_jurisdiction_validator_py",
+      "community": 0,
+      "norm_label": "jurisdiction_validator.py"
+    },
+    {
+      "label": "check_jurisdiction_void()",
+      "file_type": "code",
+      "source_file": "backend/app/services/jurisdiction_validator.py",
+      "source_location": "L64",
+      "id": "services_jurisdiction_validator_check_jurisdiction_void",
+      "community": 0,
+      "norm_label": "check_jurisdiction_void()"
+    },
+    {
+      "label": "llm_client.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L1",
+      "id": "backend_app_services_llm_client_py",
+      "community": 9,
+      "norm_label": "llm_client.py"
+    },
+    {
+      "label": "LLMClient",
+      "file_type": "code",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L9",
+      "id": "services_llm_client_llmclient",
+      "community": 9,
+      "norm_label": "llmclient"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L10",
+      "id": "services_llm_client_llmclient_init",
+      "community": 9,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": "client()",
+      "file_type": "code",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L14",
+      "id": "services_llm_client_client",
+      "community": 9,
+      "norm_label": "client()"
+    },
+    {
+      "label": ".generate()",
+      "file_type": "code",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L19",
+      "id": "services_llm_client_llmclient_generate",
+      "community": 9,
+      "norm_label": ".generate()"
+    },
+    {
+      "label": ".generate_stream()",
+      "file_type": "code",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L33",
+      "id": "services_llm_client_llmclient_generate_stream",
+      "community": 9,
+      "norm_label": ".generate_stream()"
+    },
+    {
+      "label": "RAGService",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L10",
+      "id": "services_rag_service_ragservice",
+      "community": 8,
+      "norm_label": "ragservice"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L11",
+      "id": "services_rag_service_ragservice_init",
+      "community": 8,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": "chroma_client()",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L17",
+      "id": "services_rag_service_chroma_client",
+      "community": 8,
+      "norm_label": "chroma_client()"
+    },
+    {
+      "label": "embedding_model()",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L26",
+      "id": "services_rag_service_embedding_model",
+      "community": 8,
+      "norm_label": "embedding_model()"
+    },
+    {
+      "label": "splitter()",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L32",
+      "id": "services_rag_service_splitter",
+      "community": 8,
+      "norm_label": "splitter()"
+    },
+    {
+      "label": "._embed_fn()",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L40",
+      "id": "services_rag_service_ragservice_embed_fn",
+      "community": 8,
+      "norm_label": "._embed_fn()"
+    },
+    {
+      "label": ".index_document()",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L44",
+      "id": "services_rag_service_ragservice_index_document",
+      "community": 8,
+      "norm_label": ".index_document()"
+    },
+    {
+      "label": ".query()",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L71",
+      "id": "services_rag_service_ragservice_query",
+      "community": 8,
+      "norm_label": ".query()"
+    },
+    {
+      "label": ".delete_session()",
+      "file_type": "code",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L97",
+      "id": "services_rag_service_ragservice_delete_session",
+      "community": 8,
+      "norm_label": ".delete_session()"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend/app/services/__init__.py",
+      "source_location": "L1",
+      "id": "backend_app_services_init_py",
+      "community": 22,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "backend/app/utils/__init__.py",
+      "source_location": "L1",
+      "id": "backend_app_utils_init_py",
+      "community": 23,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "frontend/next-env.d.ts",
+      "source_location": "L1",
+      "id": "frontend_next_env_d_ts",
+      "community": 24,
+      "norm_label": "next-env.d.ts"
+    },
+    {
+      "label": "next.config.js",
+      "file_type": "code",
+      "source_file": "frontend/next.config.js",
+      "source_location": "L1",
+      "id": "frontend_next_config_js",
+      "community": 25,
+      "norm_label": "next.config.js"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L1",
+      "id": "frontend_package_json",
+      "community": 1,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L2",
+      "id": "frontend_package_name",
+      "community": 1,
+      "norm_label": "name"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L3",
+      "id": "frontend_package_version",
+      "community": 1,
+      "norm_label": "version"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L4",
+      "id": "frontend_package_private",
+      "community": 1,
+      "norm_label": "private"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L5",
+      "id": "frontend_package_scripts",
+      "community": 1,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L6",
+      "id": "frontend_package_scripts_dev",
+      "community": 1,
+      "norm_label": "dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L7",
+      "id": "frontend_package_scripts_build",
+      "community": 1,
+      "norm_label": "build"
+    },
+    {
+      "label": "start",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L8",
+      "id": "frontend_package_scripts_start",
+      "community": 1,
+      "norm_label": "start"
+    },
+    {
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L9",
+      "id": "frontend_package_scripts_lint",
+      "community": 1,
+      "norm_label": "lint"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L11",
+      "id": "frontend_package_dependencies",
+      "community": 1,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "next",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L12",
+      "id": "frontend_package_dependencies_next",
+      "community": 1,
+      "norm_label": "next"
+    },
+    {
+      "label": "react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L13",
+      "id": "frontend_package_dependencies_react",
+      "community": 1,
+      "norm_label": "react"
+    },
+    {
+      "label": "react-dom",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L14",
+      "id": "frontend_package_dependencies_react_dom",
+      "community": 1,
+      "norm_label": "react-dom"
+    },
+    {
+      "label": "diff",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L15",
+      "id": "frontend_package_dependencies_diff",
+      "community": 1,
+      "norm_label": "diff"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L17",
+      "id": "frontend_package_devdependencies",
+      "community": 1,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "@types/node",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L18",
+      "id": "frontend_package_devdependencies_types_node",
+      "community": 1,
+      "norm_label": "@types/node"
+    },
+    {
+      "label": "@types/react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L19",
+      "id": "frontend_package_devdependencies_types_react",
+      "community": 1,
+      "norm_label": "@types/react"
+    },
+    {
+      "label": "@types/diff",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L21",
+      "id": "frontend_package_devdependencies_types_diff",
+      "community": 1,
+      "norm_label": "@types/diff"
+    },
+    {
+      "label": "autoprefixer",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L22",
+      "id": "frontend_package_devdependencies_autoprefixer",
+      "community": 1,
+      "norm_label": "autoprefixer"
+    },
+    {
+      "label": "postcss",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L23",
+      "id": "frontend_package_devdependencies_postcss",
+      "community": 1,
+      "norm_label": "postcss"
+    },
+    {
+      "label": "tailwindcss",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L24",
+      "id": "frontend_package_devdependencies_tailwindcss",
+      "community": 1,
+      "norm_label": "tailwindcss"
+    },
+    {
+      "label": "typescript",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L25",
+      "id": "frontend_package_devdependencies_typescript",
+      "community": 1,
+      "norm_label": "typescript"
+    },
+    {
+      "label": "postcss.config.js",
+      "file_type": "code",
+      "source_file": "frontend/postcss.config.js",
+      "source_location": "L1",
+      "id": "frontend_postcss_config_js",
+      "community": 26,
+      "norm_label": "postcss.config.js"
+    },
+    {
+      "label": "tailwind.config.js",
+      "file_type": "code",
+      "source_file": "frontend/tailwind.config.js",
+      "source_location": "L1",
+      "id": "frontend_tailwind_config_js",
+      "community": 27,
+      "norm_label": "tailwind.config.js"
+    },
+    {
+      "label": "tsconfig.json",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L1",
+      "id": "frontend_tsconfig_json",
+      "community": 3,
+      "norm_label": "tsconfig.json"
+    },
+    {
+      "label": "compilerOptions",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L2",
+      "id": "frontend_tsconfig_compileroptions",
+      "community": 3,
+      "norm_label": "compileroptions"
+    },
+    {
+      "label": "target",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L3",
+      "id": "frontend_tsconfig_compileroptions_target",
+      "community": 3,
+      "norm_label": "target"
+    },
+    {
+      "label": "lib",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L4",
+      "id": "frontend_tsconfig_compileroptions_lib",
+      "community": 3,
+      "norm_label": "lib"
+    },
+    {
+      "label": "allowJs",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L5",
+      "id": "frontend_tsconfig_compileroptions_allowjs",
+      "community": 3,
+      "norm_label": "allowjs"
+    },
+    {
+      "label": "skipLibCheck",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L6",
+      "id": "frontend_tsconfig_compileroptions_skiplibcheck",
+      "community": 3,
+      "norm_label": "skiplibcheck"
+    },
+    {
+      "label": "strict",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L7",
+      "id": "frontend_tsconfig_compileroptions_strict",
+      "community": 3,
+      "norm_label": "strict"
+    },
+    {
+      "label": "noEmit",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L8",
+      "id": "frontend_tsconfig_compileroptions_noemit",
+      "community": 3,
+      "norm_label": "noemit"
+    },
+    {
+      "label": "esModuleInterop",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L9",
+      "id": "frontend_tsconfig_compileroptions_esmoduleinterop",
+      "community": 3,
+      "norm_label": "esmoduleinterop"
+    },
+    {
+      "label": "module",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L10",
+      "id": "frontend_tsconfig_compileroptions_module",
+      "community": 3,
+      "norm_label": "module"
+    },
+    {
+      "label": "moduleResolution",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L11",
+      "id": "frontend_tsconfig_compileroptions_moduleresolution",
+      "community": 3,
+      "norm_label": "moduleresolution"
+    },
+    {
+      "label": "resolveJsonModule",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L12",
+      "id": "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "community": 3,
+      "norm_label": "resolvejsonmodule"
+    },
+    {
+      "label": "isolatedModules",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L13",
+      "id": "frontend_tsconfig_compileroptions_isolatedmodules",
+      "community": 3,
+      "norm_label": "isolatedmodules"
+    },
+    {
+      "label": "jsx",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L14",
+      "id": "frontend_tsconfig_compileroptions_jsx",
+      "community": 3,
+      "norm_label": "jsx"
+    },
+    {
+      "label": "incremental",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L15",
+      "id": "frontend_tsconfig_compileroptions_incremental",
+      "community": 3,
+      "norm_label": "incremental"
+    },
+    {
+      "label": "plugins",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L16",
+      "id": "frontend_tsconfig_compileroptions_plugins",
+      "community": 3,
+      "norm_label": "plugins"
+    },
+    {
+      "label": "paths",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L17",
+      "id": "frontend_tsconfig_compileroptions_paths",
+      "community": 3,
+      "norm_label": "paths"
+    },
+    {
+      "label": "@/*",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L18",
+      "id": "frontend_tsconfig_paths",
+      "community": 3,
+      "norm_label": "@/*"
+    },
+    {
+      "label": "include",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L21",
+      "id": "frontend_tsconfig_include",
+      "community": 3,
+      "norm_label": "include"
+    },
+    {
+      "label": "exclude",
+      "file_type": "code",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L22",
+      "id": "frontend_tsconfig_exclude",
+      "community": 3,
+      "norm_label": "exclude"
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "frontend/app/layout.tsx",
+      "source_location": "L1",
+      "id": "frontend_app_layout_tsx",
+      "community": 10,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "frontend/app/layout.tsx",
+      "source_location": "L4",
+      "id": "app_layout_metadata",
+      "community": 10,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "frontend/app/layout.tsx",
+      "source_location": "L9",
+      "id": "app_layout_rootlayout",
+      "community": 10,
+      "norm_label": "rootlayout()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L1",
+      "id": "frontend_app_page_tsx",
+      "community": 4,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L9",
+      "id": "app_page_home",
+      "community": 4,
+      "norm_label": "home()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/page.tsx",
+      "source_location": "L1",
+      "id": "frontend_app_audit_sessionid_page_tsx",
+      "community": 6,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "AuditPage()",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/page.tsx",
+      "source_location": "L10",
+      "id": "sessionid_page_auditpage",
+      "community": 6,
+      "norm_label": "auditpage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/chat/page.tsx",
+      "source_location": "L1",
+      "id": "frontend_app_audit_sessionid_chat_page_tsx",
+      "community": 4,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "ChatPage()",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/chat/page.tsx",
+      "source_location": "L8",
+      "id": "chat_page_chatpage",
+      "community": 4,
+      "norm_label": "chatpage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/failed/page.tsx",
+      "source_location": "L1",
+      "id": "frontend_app_audit_sessionid_failed_page_tsx",
+      "community": 14,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "FailedPage()",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/failed/page.tsx",
+      "source_location": "L5",
+      "id": "failed_page_failedpage",
+      "community": 14,
+      "norm_label": "failedpage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/processing/page.tsx",
+      "source_location": "L1",
+      "id": "frontend_app_audit_sessionid_processing_page_tsx",
+      "community": 4,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "STAGES",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/processing/page.tsx",
+      "source_location": "L7",
+      "id": "processing_page_stages",
+      "community": 4,
+      "norm_label": "stages"
+    },
+    {
+      "label": "ProcessingPage()",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/processing/page.tsx",
+      "source_location": "L14",
+      "id": "processing_page_processingpage",
+      "community": 4,
+      "norm_label": "processingpage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L1",
+      "id": "frontend_app_audit_sessionid_redline_page_tsx",
+      "community": 6,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "RedlinePage()",
+      "file_type": "code",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L10",
+      "id": "redline_page_redlinepage",
+      "community": 6,
+      "norm_label": "redlinepage()"
+    },
+    {
+      "label": "ChatInterface.tsx",
+      "file_type": "code",
+      "source_file": "frontend/components/ChatInterface.tsx",
+      "source_location": "L1",
+      "id": "frontend_components_chatinterface_tsx",
+      "community": 4,
+      "norm_label": "chatinterface.tsx"
+    },
+    {
+      "label": "ClauseFlagCard.tsx",
+      "file_type": "code",
+      "source_file": "frontend/components/ClauseFlagCard.tsx",
+      "source_location": "L1",
+      "id": "frontend_components_clauseflagcard_tsx",
+      "community": 6,
+      "norm_label": "clauseflagcard.tsx"
+    },
+    {
+      "label": "SEVERITY_COLORS",
+      "file_type": "code",
+      "source_file": "frontend/components/ClauseFlagCard.tsx",
+      "source_location": "L5",
+      "id": "components_clauseflagcard_severity_colors",
+      "community": 6,
+      "norm_label": "severity_colors"
+    },
+    {
+      "label": "CostImpactCard.tsx",
+      "file_type": "code",
+      "source_file": "frontend/components/CostImpactCard.tsx",
+      "source_location": "L1",
+      "id": "frontend_components_costimpactcard_tsx",
+      "community": 6,
+      "norm_label": "costimpactcard.tsx"
+    },
+    {
+      "label": "DocumentTypeSelector.tsx",
+      "file_type": "code",
+      "source_file": "frontend/components/DocumentTypeSelector.tsx",
+      "source_location": "L1",
+      "id": "frontend_components_documenttypeselector_tsx",
+      "community": 4,
+      "norm_label": "documenttypeselector.tsx"
+    },
+    {
+      "label": "FairnessScoreBadge.tsx",
+      "file_type": "code",
+      "source_file": "frontend/components/FairnessScoreBadge.tsx",
+      "source_location": "L1",
+      "id": "frontend_components_fairnessscorebadge_tsx",
+      "community": 6,
+      "norm_label": "fairnessscorebadge.tsx"
+    },
+    {
+      "label": "GRADE_COLORS",
+      "file_type": "code",
+      "source_file": "frontend/components/FairnessScoreBadge.tsx",
+      "source_location": "L1",
+      "id": "components_fairnessscorebadge_grade_colors",
+      "community": 6,
+      "norm_label": "grade_colors"
+    },
+    {
+      "label": "GRADE_LABELS",
+      "file_type": "code",
+      "source_file": "frontend/components/FairnessScoreBadge.tsx",
+      "source_location": "L9",
+      "id": "components_fairnessscorebadge_grade_labels",
+      "community": 6,
+      "norm_label": "grade_labels"
+    },
+    {
+      "label": "JurisdictionSelector.tsx",
+      "file_type": "code",
+      "source_file": "frontend/components/JurisdictionSelector.tsx",
+      "source_location": "L1",
+      "id": "frontend_components_jurisdictionselector_tsx",
+      "community": 4,
+      "norm_label": "jurisdictionselector.tsx"
+    },
+    {
+      "label": "RedlineDiffView.tsx",
+      "file_type": "code",
+      "source_file": "frontend/components/RedlineDiffView.tsx",
+      "source_location": "L1",
+      "id": "frontend_components_redlinediffview_tsx",
+      "community": 6,
+      "norm_label": "redlinediffview.tsx"
+    },
+    {
+      "label": "api.ts",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L1",
+      "id": "frontend_lib_api_ts",
+      "community": 4,
+      "norm_label": "api.ts"
+    },
+    {
+      "label": "getSessionToken()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L3",
+      "id": "lib_api_getsessiontoken",
+      "community": 4,
+      "norm_label": "getsessiontoken()"
+    },
+    {
+      "label": "apiFetch()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L13",
+      "id": "lib_api_apifetch",
+      "community": 4,
+      "norm_label": "apifetch()"
+    },
+    {
+      "label": "uploadDocument()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L35",
+      "id": "lib_api_uploaddocument",
+      "community": 0,
+      "norm_label": "uploaddocument()"
+    },
+    {
+      "label": "getAuditStatus()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L48",
+      "id": "lib_api_getauditstatus",
+      "community": 4,
+      "norm_label": "getauditstatus()"
+    },
+    {
+      "label": "getAuditResults()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L53",
+      "id": "lib_api_getauditresults",
+      "community": 5,
+      "norm_label": "getauditresults()"
+    },
+    {
+      "label": "getJurisdictions()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L58",
+      "id": "lib_api_getjurisdictions",
+      "community": 4,
+      "norm_label": "getjurisdictions()"
+    },
+    {
+      "label": "getDocumentTypes()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L63",
+      "id": "lib_api_getdocumenttypes",
+      "community": 4,
+      "norm_label": "getdocumenttypes()"
+    },
+    {
+      "label": "exportRedline()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L68",
+      "id": "lib_api_exportredline",
+      "community": 2,
+      "norm_label": "exportredline()"
+    },
+    {
+      "label": "streamCounterClause()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L83",
+      "id": "lib_api_streamcounterclause",
+      "community": 4,
+      "norm_label": "streamcounterclause()"
+    },
+    {
+      "label": "connectChat()",
+      "file_type": "code",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L147",
+      "id": "lib_api_connectchat",
+      "community": 4,
+      "norm_label": "connectchat()"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "skills_lock_json",
+      "target": "legalease_v2_skills_lock_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "skills_lock_json",
+      "target": "legalease_v2_skills_lock_skills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills",
+      "target": "legalease_v2_skills_lock_skills_frontend_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills",
+      "target": "legalease_v2_skills_lock_skills_next_best_practices",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills",
+      "target": "legalease_v2_skills_lock_skills_ui_ux_pro_max",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_frontend_design",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_source",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_frontend_design",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_sourcetype",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_frontend_design",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_skillpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_frontend_design",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_computedhash",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_next_best_practices",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_source",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_next_best_practices",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_sourcetype",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_next_best_practices",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_skillpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_next_best_practices",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_computedhash",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_ui_ux_pro_max",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_source",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_ui_ux_pro_max",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_sourcetype",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_ui_ux_pro_max",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_skillpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "skills-lock.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "legalease_v2_skills_lock_skills_ui_ux_pro_max",
+      "target": "legalease_v2_skills_lock_ui_ux_pro_max_computedhash",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode/opencode.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "opencode_opencode_json",
+      "target": "opencode_opencode_plugin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".opencode/plugins/graphify.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "opencode_plugins_graphify_js",
+      "target": "plugins_graphify_graphifyplugin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/config.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_app_config_py",
+      "target": "app_config_settings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/config.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "app_config_settings",
+      "target": "basesettings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/database.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "backend_app_database_py",
+      "target": "app_database_get_db",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "backend_app_errors_py",
+      "target": "enum",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "backend_app_errors_py",
+      "target": "app_errors_errorcode",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "backend_app_errors_py",
+      "target": "app_errors_apperror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "backend_app_errors_py",
+      "target": "app_errors_error_response",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "app_errors_errorcode",
+      "target": "str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "app_errors_errorcode",
+      "target": "enum",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/__init__.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "v1_init_chat_websocket",
+      "target": "str"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "str"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text_from_pdf",
+      "target": "str"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text_from_pdf_plumber",
+      "target": "str"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text_from_txt",
+      "target": "str"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "app_errors_apperror",
+      "target": "exception",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/errors.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "app_errors_apperror",
+      "target": "app_errors_apperror_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "v1_routes_check_rate_limit",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "lib_api_uploaddocument",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "lib_api_getauditstatus",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L197",
+      "weight": 1.0,
+      "source": "lib_api_getauditresults",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L286",
+      "weight": 1.0,
+      "source": "v1_routes_generate_counter_clause",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L335",
+      "weight": 1.0,
+      "source": "lib_api_exportredline",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text_from_pdf",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text_from_pdf_plumber",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text_from_txt",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text",
+      "target": "app_errors_apperror"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "lib_api_uploaddocument",
+      "target": "app_errors_error_response"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "lib_api_getauditstatus",
+      "target": "app_errors_error_response"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L197",
+      "weight": 1.0,
+      "source": "lib_api_getauditresults",
+      "target": "app_errors_error_response"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L286",
+      "weight": 1.0,
+      "source": "v1_routes_generate_counter_clause",
+      "target": "app_errors_error_response"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L335",
+      "weight": 1.0,
+      "source": "lib_api_exportredline",
+      "target": "app_errors_error_response"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/main.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "backend_app_main_py",
+      "target": "app_main_lifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "v1_routes_require_session_token",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "v1_routes_check_rate_limit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "lib_api_uploaddocument",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L148",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "lib_api_getauditstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L183",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "lib_api_getauditresults",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L271",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "v1_routes_generate_counter_clause",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L321",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "lib_api_exportredline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L393",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "v1_routes_list_jurisdictions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L401",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "v1_routes_list_document_types",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L409",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_routes_py",
+      "target": "v1_routes_submit_flag_feedback",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "v1_routes_check_rate_limit",
+      "target": "models_domain_ratelimit"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/counter_clause.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "backend_app_services_counter_clause_py",
+      "target": "v1_routes_generate_counter_clause",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L416",
+      "weight": 1.0,
+      "source": "v1_routes_submit_flag_feedback",
+      "target": "models_domain_flagfeedback"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/api/v1/__init__.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "backend_app_api_v1_init_py",
+      "target": "v1_init_chat_websocket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "backend_app_models_domain_py",
+      "target": "models_domain_documentsession",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "backend_app_models_domain_py",
+      "target": "models_domain_clauseflag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "backend_app_models_domain_py",
+      "target": "models_domain_costitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "backend_app_models_domain_py",
+      "target": "models_domain_flagfeedback",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "backend_app_models_domain_py",
+      "target": "models_domain_auditlog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "backend_app_models_domain_py",
+      "target": "models_domain_ratelimit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "models_domain_documentsession",
+      "target": "base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "lib_api_uploaddocument",
+      "target": "models_domain_documentsession"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "models_domain_clauseflag",
+      "target": "base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "models_domain_costitem",
+      "target": "base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "models_domain_flagfeedback",
+      "target": "base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "models_domain_auditlog",
+      "target": "base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/domain.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "models_domain_ratelimit",
+      "target": "base",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "models_domain_clauseflag"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "models_domain_costitem"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "lib_api_uploaddocument",
+      "target": "models_domain_auditlog"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L114",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "models_domain_auditlog"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_documenttypeoption",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_jurisdictionoption",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_uploadresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_auditstatusresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_clauseflagschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_costitemschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_auditresultschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_counterclauserequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_counterclauseresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_chatmessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_chatrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_flagfeedbackrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "backend_app_models_schemas_py",
+      "target": "models_schemas_errordetail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "models_schemas_documenttypeoption",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "models_schemas_jurisdictionoption",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "models_schemas_uploadresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "models_schemas_auditstatusresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "models_schemas_clauseflagschema",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "models_schemas_costitemschema",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "models_schemas_auditresultschema",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "models_schemas_counterclauserequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "models_schemas_counterclauseresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "models_schemas_chatmessage",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "models_schemas_chatrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "models_schemas_flagfeedbackrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/models/schemas.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "models_schemas_errordetail",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "lib_api_uploaddocument",
+      "target": "models_schemas_uploadresponse"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "lib_api_getauditstatus",
+      "target": "models_schemas_auditstatusresponse"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L228",
+      "weight": 1.0,
+      "source": "lib_api_getauditresults",
+      "target": "models_schemas_clauseflagschema"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L245",
+      "weight": 1.0,
+      "source": "lib_api_getauditresults",
+      "target": "models_schemas_costitemschema"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L257",
+      "weight": 1.0,
+      "source": "lib_api_getauditresults",
+      "target": "models_schemas_auditresultschema"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/audit_engine.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "backend_app_services_audit_engine_py",
+      "target": "services_audit_engine_run_audit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "services_audit_engine_run_audit"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "backend_app_services_audit_processor_py",
+      "target": "services_audit_processor_process_audit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "services_jurisdiction_validator_check_jurisdiction_void"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "services_fairness_scorer_calculate_fairness_score"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "services_cost_extractor_extract_costs"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/services/audit_processor.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "services_audit_processor_process_audit",
+      "target": "frontend_package_dependencies_next"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/cost_extractor.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "backend_app_services_cost_extractor_py",
+      "target": "services_cost_extractor_extract_costs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/export_service.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "backend_app_services_export_service_py",
+      "target": "services_export_service_generate_redline_pdf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L367",
+      "weight": 1.0,
+      "source": "lib_api_exportredline",
+      "target": "services_export_service_generate_redline_pdf"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/fairness_scorer.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "backend_app_services_fairness_scorer_py",
+      "target": "services_fairness_scorer_calculate_fairness_score",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "backend_app_services_ingestion_py",
+      "target": "services_ingestion_extract_text_from_pdf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "backend_app_services_ingestion_py",
+      "target": "services_ingestion_extract_text_from_pdf_plumber",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "backend_app_services_ingestion_py",
+      "target": "services_ingestion_extract_text_from_txt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "backend_app_services_ingestion_py",
+      "target": "services_ingestion_extract_text",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text",
+      "target": "services_ingestion_extract_text_from_pdf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text",
+      "target": "services_ingestion_extract_text_from_pdf_plumber",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/ingestion.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "services_ingestion_extract_text",
+      "target": "services_ingestion_extract_text_from_txt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "lib_api_uploaddocument",
+      "target": "services_ingestion_extract_text"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/jurisdiction_validator.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "backend_app_services_jurisdiction_validator_py",
+      "target": "services_jurisdiction_validator_check_jurisdiction_void",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "backend_app_services_llm_client_py",
+      "target": "services_llm_client_llmclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "backend_app_services_llm_client_py",
+      "target": "services_llm_client_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "services_llm_client_llmclient",
+      "target": "services_llm_client_llmclient_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "services_llm_client_llmclient",
+      "target": "services_llm_client_llmclient_generate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/llm_client.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "services_llm_client_llmclient",
+      "target": "services_llm_client_llmclient_generate_stream",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice",
+      "target": "services_rag_service_ragservice_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice",
+      "target": "services_rag_service_chroma_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice",
+      "target": "services_rag_service_embedding_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice",
+      "target": "services_rag_service_splitter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice",
+      "target": "services_rag_service_ragservice_embed_fn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice",
+      "target": "services_rag_service_ragservice_index_document",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice",
+      "target": "services_rag_service_ragservice_query",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice",
+      "target": "services_rag_service_ragservice_delete_session",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice_index_document",
+      "target": "services_rag_service_ragservice_embed_fn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/services/rag_service.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "services_rag_service_ragservice_query",
+      "target": "services_rag_service_ragservice_embed_fn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_private",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_devdependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_lint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_next",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_diff",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/app/api/v1/routes.py",
+      "source_location": "L244",
+      "weight": 1.0,
+      "source": "lib_api_getauditresults",
+      "target": "frontend_package_dependencies_next"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_node",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_diff",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_autoprefixer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_postcss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_tailwindcss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_typescript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_json",
+      "target": "frontend_tsconfig_compileroptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_json",
+      "target": "frontend_tsconfig_include",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_json",
+      "target": "frontend_tsconfig_exclude",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_lib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_allowjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_skiplibcheck",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_strict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_noemit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_esmoduleinterop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_module",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_moduleresolution",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_isolatedmodules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_incremental",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_plugins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions",
+      "target": "frontend_tsconfig_compileroptions_paths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "frontend_tsconfig_compileroptions_paths",
+      "target": "frontend_tsconfig_paths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_app_layout_tsx",
+      "target": "app_layout_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/layout.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_app_layout_tsx",
+      "target": "app_layout_rootlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_app_page_tsx",
+      "target": "frontend_components_jurisdictionselector_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_app_page_tsx",
+      "target": "frontend_components_documenttypeselector_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_app_page_tsx",
+      "target": "frontend_lib_api_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_app_page_tsx",
+      "target": "lib_api_uploaddocument",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_app_page_tsx",
+      "target": "lib_api_getjurisdictions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_app_page_tsx",
+      "target": "lib_api_getdocumenttypes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_app_page_tsx",
+      "target": "app_page_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_page_tsx",
+      "target": "frontend_components_fairnessscorebadge_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_page_tsx",
+      "target": "frontend_components_costimpactcard_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_page_tsx",
+      "target": "frontend_components_clauseflagcard_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_page_tsx",
+      "target": "frontend_lib_api_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_page_tsx",
+      "target": "lib_api_getauditresults",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_page_tsx",
+      "target": "sessionid_page_auditpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/chat/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_chat_page_tsx",
+      "target": "frontend_components_chatinterface_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/chat/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_chat_page_tsx",
+      "target": "frontend_lib_api_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/chat/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_chat_page_tsx",
+      "target": "lib_api_getauditresults",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/chat/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_chat_page_tsx",
+      "target": "chat_page_chatpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/failed/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_failed_page_tsx",
+      "target": "failed_page_failedpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/processing/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_processing_page_tsx",
+      "target": "frontend_lib_api_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/processing/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_processing_page_tsx",
+      "target": "lib_api_getauditstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/processing/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_processing_page_tsx",
+      "target": "processing_page_stages",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/processing/page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_processing_page_tsx",
+      "target": "processing_page_processingpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_redline_page_tsx",
+      "target": "frontend_components_redlinediffview_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_redline_page_tsx",
+      "target": "frontend_components_clauseflagcard_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_redline_page_tsx",
+      "target": "frontend_components_fairnessscorebadge_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_redline_page_tsx",
+      "target": "frontend_lib_api_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_redline_page_tsx",
+      "target": "lib_api_getauditresults",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_redline_page_tsx",
+      "target": "lib_api_streamcounterclause",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_redline_page_tsx",
+      "target": "lib_api_exportredline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/app/audit/[sessionId]/redline/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "frontend_app_audit_sessionid_redline_page_tsx",
+      "target": "redline_page_redlinepage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/ChatInterface.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_components_chatinterface_tsx",
+      "target": "frontend_lib_api_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/ChatInterface.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_components_chatinterface_tsx",
+      "target": "lib_api_connectchat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/ClauseFlagCard.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_components_clauseflagcard_tsx",
+      "target": "components_clauseflagcard_severity_colors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/FairnessScoreBadge.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "frontend_components_fairnessscorebadge_tsx",
+      "target": "components_fairnessscorebadge_grade_colors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/FairnessScoreBadge.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_components_fairnessscorebadge_tsx",
+      "target": "components_fairnessscorebadge_grade_labels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_getsessiontoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_apifetch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_uploaddocument",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_getauditstatus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_getauditresults",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_getjurisdictions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_getdocumenttypes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_exportredline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_streamcounterclause",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "frontend_lib_api_ts",
+      "target": "lib_api_connectchat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "lib_api_apifetch",
+      "target": "lib_api_getsessiontoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "lib_api_streamcounterclause",
+      "target": "lib_api_getsessiontoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "lib_api_uploaddocument",
+      "target": "lib_api_apifetch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "lib_api_getauditstatus",
+      "target": "lib_api_apifetch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "lib_api_getauditresults",
+      "target": "lib_api_apifetch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "lib_api_getjurisdictions",
+      "target": "lib_api_apifetch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "lib_api_getdocumenttypes",
+      "target": "lib_api_apifetch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/api.ts",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "lib_api_exportredline",
+      "target": "lib_api_apifetch",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
