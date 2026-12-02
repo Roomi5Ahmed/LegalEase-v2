@@ -1,5 +1,6 @@
 import json
 from typing import AsyncGenerator
+from urllib import response
 
 import httpx
 
@@ -8,9 +9,9 @@ from app.config import settings
 
 class LLMClient:
     def __init__(self):
-        self.base_url = "https://api.mistral.ai/v1"
+        self.base_url = settings.llm_base_url
         self.headers = {
-            "Authorization": f"Bearer {settings.mistral_api_key}",
+            "Authorization": f"Bearer {settings.llm_api_key}",
             "Content-Type": "application/json",
         }
 
@@ -34,6 +35,8 @@ class LLMClient:
                 headers=self.headers,
                 json=payload,
             )
+            if response.status_code >= 400:
+                print("LLM error:", response.status_code, response.text)
             response.raise_for_status()
             data = response.json()
             return data["choices"][0]["message"]["content"]

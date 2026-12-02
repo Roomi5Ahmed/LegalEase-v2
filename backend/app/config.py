@@ -7,7 +7,12 @@ class Settings(BaseSettings):
     chroma_port: int = 8001
     chroma_mode: str = "http"  # "http" or "embedded"
     chroma_path: str = "/tmp/chroma"  # for embedded mode
-    mistral_api_key: str = ""
+
+    # LLM provider (any OpenAI-compatible API)
+    llm_base_url: str = "https://generativelanguage.googleapis.com/v1beta/openai"
+    llm_api_key: str = ""
+    llm_model: str = "gemini-2.5-flash"
+
     environment: str = "development"
     max_file_bytes: int = 10_485_760
     session_ttl_days: int = 7
@@ -17,10 +22,13 @@ class Settings(BaseSettings):
     chunk_size: int = 512
     chunk_overlap: int = 50
     rag_top_k: int = 5
-    llm_model: str = "mistral-large-latest"
     embedding_model: str = "all-MiniLM-L6-v2"
 
-    model_config = {"env_file": ".env", "env_file_encoding": "utf-8"}
+    model_config = {
+        "env_file": ".env",
+        "env_file_encoding": "utf-8",
+        "extra": "ignore",
+    }
 
 
 settings = Settings()
